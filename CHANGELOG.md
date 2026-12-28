@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.3](https://github.com/grzegorzfranus/ansible-role-package-update/compare/v3.0.2...v3.0.3) (2026-12-28)
+
+
+### Dependencies
+
+* **deps:** bump the minor-and-patch group across 1 directory with 2 updates ([#49](https://github.com/grzegorzfranus/ansible-role-package-update/issues/49)) ([a656063](https://github.com/grzegorzfranus/ansible-role-package-update/commit/a656063ddc8b62abd1f03ee5dff76f23cbb75e36))
+
 ## [3.0.2](https://github.com/grzegorzfranus/ansible-role-package-update/compare/v3.0.1...v3.0.2) (2026-10-21)
 
 
